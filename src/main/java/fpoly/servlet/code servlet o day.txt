@@ -1,0 +1,2 @@
+Nên tổ chức code thành các folder
+Nên đặt các code servlet ở folder này
